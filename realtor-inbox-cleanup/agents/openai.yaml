@@ -1,0 +1,3 @@
+display_name: Realtor Inbox Cleanup
+short_description: Clean realtor inboxes while preserving transaction records and CRM-worthy contacts.
+default_prompt: Scan my realtor inbox, classify transaction records versus promotional mail, archive before deletion when needed, and prepare a concise cleanup report.
